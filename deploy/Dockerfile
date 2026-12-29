@@ -1,0 +1,11 @@
+FROM python:3.13-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY app.py ./
+COPY athlete360 athlete360
+COPY tables tables
+COPY .streamlit .streamlit
+EXPOSE 8501
+CMD ["streamlit","run","app.py","--server.address=0.0.0.0"]
+

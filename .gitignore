@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.log
+.venv/
+.env*
+.streamlit/secrets.toml
+.pytest_cache/
+*.db
+
+.ruff_cache/

@@ -1,0 +1,11 @@
+-r ../requirements.txt
+scikit-learn==1.8.0
+statsmodels>=0.14.5
+remotezip
+requests
+pytest
+duckdb
+fastapi
+uvicorn
+ruff
+
